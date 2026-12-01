@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:nyt="http://www.nytimes.com/namespaces/rss/2.0" version="2.0">
+  <channel>
+    <title>NYT &gt; U.S. &gt; Politics</title>
+    <link>https://www.nytimes.com/section/politics</link>
+    <atom:link href="https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml" rel="self" type="application/rss+xml"></atom:link>
+    <description></description>
+    <language>en-us</language>
+    <copyright>Copyright 2026 The New York Times Company</copyright>
+    <lastBuildDate>Tue, 01 Dec 2026 16:00:37 +0000</lastBuildDate>
+    <pubDate>Tue, 01 Dec 2026 15:54:26 +0000</pubDate>
+    <image>
+      <title>NYT &gt; U.S. &gt; Politics</title>
+      <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
+      <link>https://www.nytimes.com/section/politics</link>
+    </image>
+    <item>
+      <title>How President Trump Became a Crypto Billionaire</title>
+      <link>https://www.nytimes.com/video/us/politics/100000011316769/how-president-trump-became-a-crypto-billionaire.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/video/us/politics/100000011316769/how-president-trump-became-a-crypto-billionaire.html</guid>
+      <atom:link href="https://www.nytimes.com/video/us/politics/100000011316769/how-president-trump-became-a-crypto-billionaire.html" rel="standout"></atom:link>
+      <description>President Trump made more than a billion dollars from crypto in just one year. In this special report, Natalie Kitroeff speaks with the New York Times investigative reporter Eric Lipton and the technology reporter David Yaffe-Bellany, who spent more than a year following the money.</description>
+      <pubDate>Tue, 01 Dec 2026 15:53:59 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Virtual Currency</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+    </item>
+    <item>
+      <title>A Gun Ban Born After the Sandy Hook Massacre Faces a Crucial Test</title>
+      <link>https://www.nytimes.com/2026/12/01/us/politics/supreme-court-connecticut-gun-legislation.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/us/politics/supreme-court-connecticut-gun-legislation.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/01/us/politics/supreme-court-connecticut-gun-legislation.html" rel="standout"></atom:link>
+      <description>The Supreme Court review of Connecticut’s ban on AR-15-style weapons threatens to undo a signal achievement for Sandy Hook families who backed it.</description>
+      <dc:creator>Elizabeth Williamson</dc:creator>
+      <pubDate>Tue, 01 Dec 2026 15:30:08 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Gun Control</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Firearms</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">State Legislatures</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Newtown, Conn, Shooting (2012)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mass Shootings</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Republican Party</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Bushmaster Firearms</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Infowars</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Remington Arms Co</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Sandy Hook Elementary School (Newtown, Conn)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Sandy Hook Promise</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Senate</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Supreme Court (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Jones, Alex (1974- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Malloy, Dannel P</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Obama, Barack</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Pozner, Noah</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Heslin, Neil</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Lewis, Jesse</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/11/30/multimedia/dc-sandyhook-1-tcpm/dc-sandyhook-1-tcpm-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Jessica Hill/Associated Press</media:credit>
+      <media:description>Veronique de la Rosa during a legislative hearing in Hartford, Conn., in January 2013. Her son, Noah Pozner, whose framed photo was beside her, was killed at Sandy Hook Elementary School six weeks earlier.</media:description>
+    </item>
+    <item>
+      <title>Colorado Starts an Effort to Provide Health Care Cost Transparency</title>
+      <link>https://www.nytimes.com/2026/12/01/business/health-care-prices-doctors-hospitals.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/business/health-care-prices-doctors-hospitals.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/01/business/health-care-prices-doctors-hospitals.html" rel="standout"></atom:link>
+      <description>Patients have few ways of learning the prices negotiated by doctors and hospitals, a blind spot that government officials and experts say contributes to escalating costs.</description>
+      <dc:creator>Christopher Rowland</dc:creator>
+      <pubDate>Tue, 01 Dec 2026 15:10:42 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Health Insurance and Managed Care</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Prices (Fares, Fees and Rates)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Medicine and Health</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hospitals</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Insurance</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">American Hospital Assn</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Polis, Jared S (1975- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Colorado</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Consumer Protection</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Finances</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/01/multimedia/01biz-hospital-prices--01-zghj/01biz-hospital-prices--01-zghj-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Morgan Lieberman for The New York Times</media:credit>
+      <media:description>Often, consumers, employers that sponsor private health plans and sometimes even doctors have little idea how much medical procedures cost.</media:description>
+    </item>
+    <item>
+      <title>Unions Put Health Care Atop Wish List for Democrats in Congress</title>
+      <link>https://www.nytimes.com/2026/11/30/business/economy/unions-midterms-health-care.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/business/economy/unions-midterms-health-care.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/30/business/economy/unions-midterms-health-care.html" rel="standout"></atom:link>
+      <description>Labor leaders want lawmakers they helped get elected to focus on health care cuts and costs that are eating into wages.</description>
+      <dc:creator>Rebecca Davis O’Brien</dc:creator>
+      <pubDate>Mon, 30 Nov 2026 16:49:17 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Organized Labor</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Health Insurance and Managed Care</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">House of Representatives</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Senate</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Prices (Fares, Fees and Rates)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Medicaid</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Fain, Shawn</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">O&#39;Brien, Sean M</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Cost of Living and Affordability</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">American Federation of Labor-Congress of Industrial Organizations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">International Assn of Machinists and Aerospace Workers</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">International Brotherhood of Teamsters</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Assn of Flight Attendants</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Service Employees International Union</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/30/multimedia/30biz-unions-healthcare--01-wqvm/30biz-unions-healthcare--01-wqvm-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Jemal Countess/Getty Images</media:credit>
+      <media:description>Service Employees International Union members called on Congress to fund “Healthcare Not Hate.” </media:description>
+    </item>
+  </channel>
+</rss>

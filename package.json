@@ -11,9 +11,15 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
+    "@types/html-to-text": "^9.0.4",
+    "@types/node": "^26.6.11",
     "fast-check": "^4.11.0",
     "typescript": "^7.0.2",
     "vite": "^8.4.0",
     "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "html-to-text": "^10.0.1",
+    "rss-parser": "^3.13.0"
   }
 }

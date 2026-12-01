@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:nyt="http://www.nytimes.com/namespaces/rss/2.0" version="2.0">
+  <channel>
+    <title>NYT &gt; U.S. News</title>
+    <link>https://www.nytimes.com/section/us</link>
+    <atom:link href="https://rss.nytimes.com/services/xml/rss/nyt/US.xml" rel="self" type="application/rss+xml"></atom:link>
+    <description></description>
+    <language>en-us</language>
+    <copyright>Copyright 2026 The New York Times Company</copyright>
+    <lastBuildDate>Tue, 01 Dec 2026 16:00:13 +0000</lastBuildDate>
+    <pubDate>Tue, 01 Dec 2026 15:54:26 +0000</pubDate>
+    <image>
+      <title>NYT &gt; U.S. News</title>
+      <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
+      <link>https://www.nytimes.com/section/us</link>
+    </image>
+    <item>
+      <title>American vs. Chinese Mahjong: Why the Rivalry Is Stirring Controversy</title>
+      <link>https://www.nytimes.com/2026/11/22/world/asia/mahjong-american-chinese-controversy.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/22/world/asia/mahjong-american-chinese-controversy.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/11/22/world/asia/mahjong-american-chinese-controversy.html" rel="standout"></atom:link>
+      <description>American mahjong, with its own tiles and rules, has overshadowed the traditional Chinese game. The rivalry has fueled anger and cultural misunderstanding.</description>
+      <dc:creator>Amy Qin</dc:creator>
+      <pubDate>Mon, 23 Nov 2026 21:46:34 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mah-Jongg (Game)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Chinese-Americans</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Asian-Americans</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">California</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">vis-photo</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/11/20/multimedia/00nat-mahjong-promo-qhpv/00nat-mahjong-promo-qhpv-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Ricardo Nagaoka for The New York Times</media:credit>
+    </item>
+    <item>
+      <title>How President Trump Became a Crypto Billionaire</title>
+      <link>https://www.nytimes.com/video/us/politics/100000011316769/how-president-trump-became-a-crypto-billionaire.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/video/us/politics/100000011316769/how-president-trump-became-a-crypto-billionaire.html</guid>
+      <atom:link href="https://www.nytimes.com/video/us/politics/100000011316769/how-president-trump-became-a-crypto-billionaire.html" rel="standout"></atom:link>
+      <description>President Trump made more than a billion dollars from crypto in just one year. In this special report, Natalie Kitroeff speaks with the New York Times investigative reporter Eric Lipton and the technology reporter David Yaffe-Bellany, who spent more than a year following the money.</description>
+      <pubDate>Tue, 01 Dec 2026 15:53:59 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Virtual Currency</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+    </item>
+    <item>
+      <title>A Gun Ban Born After the Sandy Hook Massacre Faces a Crucial Test</title>
+      <link>https://www.nytimes.com/2026/12/01/us/politics/supreme-court-connecticut-gun-legislation.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/us/politics/supreme-court-connecticut-gun-legislation.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/01/us/politics/supreme-court-connecticut-gun-legislation.html" rel="standout"></atom:link>
+      <description>The Supreme Court review of Connecticut’s ban on AR-15-style weapons threatens to undo a signal achievement for Sandy Hook families who backed it.</description>
+      <dc:creator>Elizabeth Williamson</dc:creator>
+      <pubDate>Tue, 01 Dec 2026 15:30:08 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Gun Control</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Law and Legislation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Firearms</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">State Legislatures</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Newtown, Conn, Shooting (2012)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mass Shootings</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Republican Party</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Bushmaster Firearms</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Infowars</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Remington Arms Co</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Sandy Hook Elementary School (Newtown, Conn)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Sandy Hook Promise</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Senate</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Supreme Court (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Jones, Alex (1974- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Malloy, Dannel P</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Obama, Barack</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Pozner, Noah</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Heslin, Neil</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Lewis, Jesse</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/11/30/multimedia/dc-sandyhook-1-tcpm/dc-sandyhook-1-tcpm-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Jessica Hill/Associated Press</media:credit>
+      <media:description>Veronique de la Rosa during a legislative hearing in Hartford, Conn., in January 2013. Her son, Noah Pozner, whose framed photo was beside her, was killed at Sandy Hook Elementary School six weeks earlier.</media:description>
+    </item>
+    <item>
+      <title>Schumer Elected Majority Leader, Defeating Challenge From the Left</title>
+      <link>https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html" rel="standout"></atom:link>
+      <description>Senator Chuck Schumer, the longtime party leader, beat Senator Chris Van Hollen, who was backed by progressives, in a contest that exposed Democratic divides.</description>
+      <dc:creator>Carl Hulse and Annie Karni</dc:creator>
+      <pubDate>Tue, 01 Dec 2026 15:54:26 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Midterm Elections (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections, Senate</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Party</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Senate</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Schumer, Charles E</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Van Hollen, Christopher Jr</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">New York State</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Maryland</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/01/multimedia/01dc-senate-promo-lfqp/01dc-senate-promo-lfqp-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Susan Walsh Andrew Caballero-Reynolds/Agence France-Presse — Getty Images</media:credit>
+    </item>
+  </channel>
+</rss>
