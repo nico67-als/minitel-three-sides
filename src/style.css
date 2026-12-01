@@ -1,0 +1,17 @@
+@font-face {
+  font-family: "Minitel";
+  src: url("/fonts/Minitel.ttf") format("truetype");
+}
+html, body { margin: 0; height: 100%; background: #000; color: #ddd; }
+#app {
+  min-height: 100dvh;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 8px; padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+}
+#screen { image-rendering: pixelated; background: #000; }
+#keybar { display: none; flex-wrap: wrap; justify-content: center; gap: 6px; padding: 0 6px; }
+#keybar button {
+  font: 12px/1 "Minitel", monospace; color: #000; background: #ddd;
+  border: 0; padding: 10px 8px; min-height: 44px;
+}
+@media (pointer: coarse) { #keybar { display: flex; } }
