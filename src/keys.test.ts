@@ -15,3 +15,8 @@ it("ignores other keys, including object prototype names", () => {
   expect(mapKey("a")).toBeNull();
   expect(mapKey("constructor")).toBeNull();
 });
+
+it("maps Backspace to CORRECTION and Delete to ANNULATION", () => {
+  expect(mapKey("Backspace")).toBe("CORRECTION");
+  expect(mapKey("Delete")).toBe("ANNULATION");
+});

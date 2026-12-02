@@ -24,9 +24,12 @@ export function fit(text: string, width = COLS): string {
   return text.length >= width ? text.slice(0, width) : text.padEnd(width);
 }
 
-/** Build the status line (row 0): connection indicator, page number, score. */
-export function statusLine(connected: boolean, page: string, score: number): string {
-  const left = connected ? "● ONLINE" : "○ OFFLINE";
+/**
+ * Build the status line (row 0): connection indicator, page number, score.
+ * `indicator` replaces the default indicator (used for the blinking "connecting" text).
+ */
+export function statusLine(connected: boolean, page: string, score: number, indicator?: string): string {
+  const left = indicator ?? (connected ? "● ONLINE" : "○ OFFLINE");
   const right = `SCORE ${score}`;
   const middle = page;
   const gap1 = Math.max(1, Math.floor((COLS - left.length - middle.length) / 2) - 1);

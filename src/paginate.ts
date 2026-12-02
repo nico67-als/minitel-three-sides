@@ -36,3 +36,11 @@ export function paginate(text: string, width = COLS, height = CONTENT_ROWS): Pag
   for (let i = 0; i < lines.length; i += height) pages.push(lines.slice(i, i + height));
   return pages;
 }
+
+/** Split already-wrapped lines into pages of at most `height` lines. Empty input gives one empty page. */
+export function paginateLines(lines: string[], height = CONTENT_ROWS): Page[] {
+  if (lines.length === 0) return [[]];
+  const pages: Page[] = [];
+  for (let i = 0; i < lines.length; i += height) pages.push(lines.slice(i, i + height));
+  return pages;
+}

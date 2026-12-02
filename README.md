@@ -10,6 +10,8 @@ npm run dev
 npm test
 ```
 
+`npm run dev` serves only the front end. To use `/api/edition` locally, run `vercel dev` (needs the API keys in `.env.local`).
+
 ## Credits
 
 The font `Minitel.ttf` comes from [Zigazou/minitel-canvas](https://github.com/zigazou/minitel-canvas) by Zigazou, licence CC0-1.0.
