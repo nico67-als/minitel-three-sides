@@ -3,3 +3,5 @@ node_modules
 dist
 .env*
 .vercel
+scripts/measure-llm.ts
+.tmp-out
